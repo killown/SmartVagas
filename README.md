@@ -1,4 +1,6 @@
 # SmartVagas 🚀
+<img width="1360" height="785" alt="image" src="https://github.com/user-attachments/assets/ab49cec9-59fd-413a-ad1e-3f986f449c7c" />
+
 > **Sistema Integrado de Observabilidade, Pipeline de Dados de Alta Performance e Inteligência de Mercado para Engenharia de Dados.**
 
 O **SmartVagas** é uma plataforma de nível empresarial (*Enterprise Ready*) projetada para automatizar o ciclo completo de ingestão, processamento distribuído, armazenamento, disponibilização e análise inteligente de vagas de tecnologia do mercado global.
