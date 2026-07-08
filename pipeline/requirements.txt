@@ -1,0 +1,8 @@
+beautifulsoup4==4.12.2
+requests==2.31.0
+fastapi==0.104.1
+uvicorn==0.24.0.post1
+pydantic==2.5.2
+motor==3.3.1
+pyspark==3.4.1
+apache-airflow==2.7.3

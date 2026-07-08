@@ -1,0 +1,6 @@
+{
+  "name": "SmartVagas",
+  "description": "Sistema de inteligência de mercado e análise automatizada de vagas utilizando processamento de dados distribuído e inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
